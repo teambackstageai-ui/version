@@ -1,8 +1,8 @@
 {
   "ios_version": "1.5.2",
   "android_version": "1.5.2",
-  "ios_inspection": true,
-  "android_inspection": true,
+  "ios_inspection": false,
+  "android_inspection": false,
   "need_update": false,
   "ios_update_reason": "Your chat, your way. More ways to customize your chats.",
   "android_update_reason": "Your chat, your way. More ways to customize your chats.",
